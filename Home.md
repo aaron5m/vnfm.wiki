@@ -1,6 +1,6 @@
 **vnFM** is a lightweight VPC deployment for team-coordinated prototyping - it is VPC in a box.
 
-Instead of ramping up server-rules and subnets, start with docker's private subnet of containers. Get building. Iterate and test. 
+Instead of ramping up server-rules and subnets, start with a **docker** subnet of **React, Vite, Node, FastAPI, Postgres,** and (optionally) **Nginx**. Get building. Iterate and test. 
 
 I spent a few hours designing the info chart below on canva. Then I asked Nano Banana to make a movie poster.
 
